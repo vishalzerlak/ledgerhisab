@@ -1,0 +1,895 @@
+/* ===== GLOBAL OVERRIDES ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f5f7fa;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.viewcustomer-container {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+  background: #f5f7fa;
+  box-sizing: border-box;
+}
+
+/* ===== CLICKABLE CUSTOMER NAME ===== */
+.customer-name-clickable {
+  cursor: pointer;
+  color: #2563eb;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.customer-name-clickable:hover {
+  text-decoration: underline;
+  color: #1d4ed8;
+  background-color: #f0f4ff;
+}
+
+/* ===== COMPREHENSIVE RESPONSIVE BREAKPOINTS ===== */
+
+/* Extra Large Screens (1400px and above) */
+@media (min-width: 1400px) {
+  .viewcustomer-container {
+    padding: 32px;
+    max-width: 1400px;
+  }
+  
+  .page-header {
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+  
+  .page-title {
+    font-size: 24px;
+  }
+  
+  .btn-primary {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+  
+  .search-container input {
+    height: 48px;
+    padding: 12px 20px;
+    font-size: 16px;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 16px 20px;
+    font-size: 15px;
+  }
+  
+  .customers-table th {
+    font-size: 14px;
+  }
+  
+  .action-buttons button {
+    width: 40px;
+    height: 40px;
+    font-size: 14px;
+  }
+  
+  .btn-passbook {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+  
+  .pagination {
+    gap: 6px;
+    margin-top: 32px;
+  }
+  
+  .pagination button {
+    padding: 10px 16px;
+    font-size: 14px;
+    min-width: 44px;
+  }
+}
+
+/* Large Desktops (1200px - 1399px) */
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .viewcustomer-container {
+    padding: 24px;
+    max-width: 1200px;
+  }
+  
+  .page-header {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .page-title {
+    font-size: 20px;
+  }
+  
+  .btn-primary {
+    padding: 11px 22px;
+    font-size: 15px;
+  }
+  
+  .search-container input {
+    height: 44px;
+    padding: 11px 18px;
+    font-size: 15px;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 14px 18px;
+    font-size: 14px;
+  }
+  
+  .customers-table th {
+    font-size: 13px;
+  }
+  
+  .action-buttons button {
+    width: 36px;
+    height: 36px;
+    font-size: 13px;
+  }
+  
+  .btn-passbook {
+    padding: 7px 14px;
+    font-size: 13px;
+  }
+  
+  .pagination {
+    gap: 5px;
+    margin-top: 28px;
+  }
+  
+  .pagination button {
+    padding: 9px 14px;
+    font-size: 13px;
+    min-width: 40px;
+  }
+}
+
+/* Medium Desktops (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .viewcustomer-container {
+    padding: 20px;
+    max-width: 1100px;
+  }
+  
+  .page-header {
+    padding: 24px;
+    margin-bottom: 24px;
+  }
+  
+  .page-title {
+    font-size: 24px;
+  }
+  
+  .btn-primary {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+  
+  .search-container input {
+    height: 40px;
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 12px 16px;
+    font-size: 14px;
+  }
+  
+  .customers-table th {
+    font-size: 13px;
+  }
+  
+  .action-buttons button {
+    width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
+  
+  .btn-passbook {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  
+  .pagination {
+    gap: 4px;
+    margin-top: 24px;
+  }
+  
+  .pagination button {
+    padding: 8px 12px;
+    font-size: 13px;
+    min-width: 36px;
+  }
+}
+
+/* Small Desktops (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .viewcustomer-container {
+    padding: 18px;
+    max-width: 100%;
+  }
+  
+  .page-header {
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .page-title {
+    font-size: 22px;
+  }
+  
+  .btn-primary {
+    padding: 9px 18px;
+    font-size: 13px;
+  }
+  
+  .search-container input {
+    height: 38px;
+    padding: 9px 14px;
+    font-size: 13px;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 10px 14px;
+    font-size: 13px;
+  }
+  
+  .customers-table th {
+    font-size: 12px;
+  }
+  
+  .action-buttons {
+    gap: 5px;
+  }
+  
+  .action-buttons button {
+    width: 30px;
+    height: 30px;
+    font-size: 11px;
+  }
+  
+  .btn-passbook {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+  
+  .pagination {
+    gap: 3px;
+    margin-top: 20px;
+  }
+  
+  .pagination button {
+    padding: 7px 10px;
+    font-size: 12px;
+    min-width: 32px;
+  }
+}
+
+/* Tablets (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  .viewcustomer-container {
+    padding: 16px;
+  }
+  
+  .page-header {
+    flex-direction: column;
+    gap: 16px;
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+  
+  .page-title {
+    font-size: 20px;
+  }
+  
+  .btn-primary {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+  
+  .search-container input {
+    height: 36px;
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+  
+  .customers-table th {
+    font-size: 11px;
+  }
+  
+  .action-buttons {
+    gap: 4px;
+  }
+  
+  .action-buttons button {
+    width: 28px;
+    height: 28px;
+    font-size: 10px;
+  }
+  
+  .btn-passbook {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+  
+  .pagination {
+    gap: 3px;
+    margin-top: 16px;
+  }
+  
+  .pagination button {
+    padding: 6px 8px;
+    font-size: 11px;
+    min-width: 28px;
+  }
+}
+
+/* Mobile Phones (480px - 575px) */
+@media (min-width: 480px) and (max-width: 575px) {
+  .viewcustomer-container {
+    padding: 14px;
+  }
+  
+  .page-header {
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+  }
+  
+  .page-title {
+    font-size: 18px;
+  }
+  
+  .btn-primary {
+    padding: 8px 16px;
+    font-size: 12px;
+  }
+  
+  .search-container input {
+    height: 34px;
+    padding: 7px 10px;
+    font-size: 12px;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
+  
+  .customers-table th {
+    font-size: 10px;
+  }
+  
+  .action-buttons {
+    gap: 3px;
+  }
+  
+  .action-buttons button {
+    width: 26px;
+    height: 26px;
+    font-size: 9px;
+  }
+  
+  .btn-passbook {
+    padding: 4px 8px;
+    font-size: 9px;
+  }
+  
+  .pagination {
+    gap: 2px;
+    margin-top: 14px;
+  }
+  
+  .pagination button {
+    padding: 5px 8px;
+    font-size: 10px;
+    min-width: 26px;
+  }
+}
+
+/* Small Mobile Phones (320px - 479px) */
+@media (max-width: 479px) {
+  .viewcustomer-container {
+    padding: 12px;
+  }
+  
+  .page-header {
+    flex-direction: column;
+    gap: 10px;
+    padding: 14px;
+    margin-bottom: 14px;
+  }
+  
+  .page-title {
+    font-size: 16px;
+  }
+  
+  .btn-primary {
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+  
+  .search-container input {
+    height: 32px;
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+  
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+  
+  .customers-table th {
+    font-size: 9px;
+  }
+  
+  .action-buttons {
+    gap: 2px;
+  }
+  
+  .action-buttons button {
+    width: 24px;
+    height: 24px;
+    font-size: 8px;
+  }
+  
+  .btn-passbook {
+    padding: 3px 6px;
+    font-size: 8px;
+  }
+  
+  .pagination {
+    gap: 2px;
+    margin-top: 12px;
+  }
+  
+  .pagination button {
+    padding: 4px 6px;
+    font-size: 9px;
+    min-width: 24px;
+  }
+}
+
+/* ===== PAGE HEADER ===== */
+.page-header {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 16px;
+  margin-bottom: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e1e5e9;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0;
+}
+
+/* ===== BUTTONS ===== */
+.btn-primary {
+  background: #6c757d;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 500;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: #5a6268;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .btn-primary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* ===== SEARCH CONTAINER ===== */
+.search-container {
+  margin-bottom: 24px;
+}
+
+.search-container input {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 14px;
+  background: #ffffff;
+  transition: border-color 0.2s ease;
+}
+
+.search-container input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.search-container input::placeholder {
+  color: #999;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .search-container input {
+    height: 36px;
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-container input {
+    height: 32px;
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+/* ===== TABLE CONTAINER ===== */
+.table-container {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  border: 1px solid #e1e5e9;
+  margin-bottom: 24px;
+}
+
+/* ===== CUSTOMERS TABLE ===== */
+.customers-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+}
+
+.customers-table thead {
+  background: #f8f9fa;
+  border-bottom: 1px solid #e1e5e9;
+}
+
+.customers-table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #2c3e50;
+  border-bottom: 1px solid #e1e5e9;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.customers-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f1f3f4;
+  font-size: 14px;
+  color: #555;
+  vertical-align: middle;
+}
+
+.customers-table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.customers-table tbody tr:hover {
+  background: #f8f9fa;
+}
+
+/* Customer name special styling */
+.customers-table tbody tr td:first-child {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .customers-table th,
+  .customers-table td {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .table-container {
+    overflow-x: auto;
+  }
+  
+  .customers-table th,
+  .customers-table td {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  
+  .customers-table th {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .customers-table th,
+  .customers-table td {
+    padding: 6px 8px;
+    font-size: 11px;
+  }
+  
+  .customers-table th {
+    font-size: 10px;
+  }
+}
+
+/* ===== ACTION BUTTONS ===== */
+.action-buttons {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+.action-buttons button {
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  font-size: 12px;
+}
+
+.btn-goods {
+  background: #2dce89;
+  color: white;
+}
+
+.btn-goods:hover {
+  background: #26af74;
+}
+
+.btn-edit {
+  background: #8898aa;
+  color: white;
+}
+
+.btn-edit:hover {
+  background: #6c7a89;
+}
+
+.btn-delete {
+  background: #8898aa;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #6c7a89;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .action-buttons {
+    gap: 4px;
+  }
+  
+  .action-buttons button {
+    width: 28px;
+    height: 28px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .action-buttons {
+    gap: 3px;
+  }
+  
+  .action-buttons button {
+    width: 24px;
+    height: 24px;
+    font-size: 10px;
+  }
+}
+
+/* ===== PASSBOOK BUTTON ===== */
+.btn-passbook {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #5e72e4;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-passbook:hover {
+  background: #4c63d2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .btn-passbook {
+    padding: 5px 10px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-passbook {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+}
+
+/* ===== PAGINATION ===== */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+
+.pagination button {
+  padding: 8px 12px;
+  border: 1px solid #3498db;
+  background: white;
+  color: #3498db;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 13px;
+  min-width: 36px;
+}
+
+.pagination button:hover {
+  background: #3498db;
+  color: white;
+}
+
+.pagination button.active-page {
+  background: #3498db;
+  color: white;
+  font-weight: 600;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pagination {
+    gap: 3px;
+    margin-top: 20px;
+  }
+  
+  .pagination button {
+    padding: 6px 10px;
+    font-size: 12px;
+    min-width: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pagination {
+    gap: 2px;
+    margin-top: 16px;
+  }
+  
+  .pagination button {
+    padding: 5px 8px;
+    font-size: 11px;
+    min-width: 28px;
+  }
+}
+
+/* ===== LOADING STATE ===== */
+.loading-state {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+}
+
+.loading-state p {
+  margin: 0;
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .loading-state {
+    padding: 30px;
+  }
+  
+  .loading-state p {
+    font-size: 14px;
+  }
+}
+
+/* ===== NO DATA STATE ===== */
+.text-center {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .text-center {
+    padding: 30px;
+    font-size: 13px;
+  }
+}
+
+/* ===== UTILITY CLASSES ===== */
+.text-white {
+  color: white;
+}
+
+.btn-sm {
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.customer-name {
+  font-weight: 600;
+  color: #2c3e50;
+}

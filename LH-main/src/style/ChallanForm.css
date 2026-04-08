@@ -1,0 +1,162 @@
+*{
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+.cf-container{
+padding:30px;
+background:#f1f5f9;
+min-height:100vh;
+}
+
+.cf-card{
+max-width:1200px;
+margin:auto;
+background:white;
+border-radius:12px;
+padding:30px;
+box-shadow:0 6px 25px rgba(0,0,0,0.08);
+}
+
+.cf-header{
+display:flex;
+align-items:center;
+margin-bottom:25px;
+border-bottom:1px solid #e5e7eb;
+padding-bottom:10px;
+}
+
+.cf-header-left{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.cf-icon{
+color:#2563eb;
+font-size:22px;
+}
+
+.cf-header h2{
+font-size:18px;
+font-weight:600;
+}
+
+.cf-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:18px;
+}
+
+.cf-field{
+display:flex;
+flex-direction:column;
+gap:5px;
+}
+
+.cf-field.full{
+grid-column:1/-1;
+}
+
+.cf-field label{
+font-size:13px;
+color:#475569;
+font-weight:500;
+}
+
+.cf-field input,
+.cf-field select{
+padding:9px 12px;
+border:1px solid #d1d5db;
+border-radius:6px;
+background:#f9fafb;
+font-size:14px;
+transition:all .2s;
+}
+
+.cf-field input:focus,
+.cf-field select:focus{
+outline:none;
+border-color:#2563eb;
+background:white;
+}
+
+.cf-deposit{
+display:flex;
+gap:10px;
+}
+
+.cf-product-btn{
+margin-top:20px;
+display:flex;
+justify-content:flex-end;
+}
+
+.btn-insert-product{
+background:#2563eb;
+color:white;
+border:none;
+padding:8px 14px;
+border-radius:6px;
+cursor:pointer;
+font-size:14px;
+}
+
+.btn-insert-product:hover{
+background:#1d4ed8;
+}
+
+.insert-product-inline{
+margin-top:20px;
+border-top:2px solid #e2e8f0;
+padding-top:20px;
+}
+
+.cf-buttons{
+margin-top:25px;
+display:flex;
+justify-content:flex-end;
+gap:10px;
+}
+
+.btn-primary{
+background:#2563eb;
+color:white;
+border:none;
+padding:9px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.btn-primary:hover{
+background:#1e40af;
+}
+
+.btn-outline{
+border:1px solid #cbd5e1;
+background:white;
+padding:9px 18px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.btn-outline:hover{
+background:#f1f5f9;
+}
+
+@media(max-width:768px){
+
+.cf-buttons{
+flex-direction:column;
+}
+
+.btn-primary,
+.btn-outline{
+width:100%;
+}
+
+.btn-insert-product{
+width:100%;
+}
+
+}

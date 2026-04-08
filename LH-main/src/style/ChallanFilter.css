@@ -1,0 +1,185 @@
+/* ===============================
+   FILTER CARD (Popup Style)
+================================= */
+.filter-card {
+  
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid rgba(94, 156, 234, 0.25);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.18);
+  padding: 26px;
+  animation: fadeSlide 0.3s ease;
+}
+
+@keyframes fadeSlide {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===============================
+   HEADER
+================================= */
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.filter-header h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #334155;
+  margin: 0;
+}
+
+.filter-header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+/* ===============================
+   LABELS
+================================= */
+.filter-card label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #475569;
+  margin-bottom: 6px;
+  display: block;
+}
+
+/* ===============================
+   SEARCH BOX
+================================= */
+.search-box {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.search-box svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 12px 10px 36px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #5e9cea;
+  box-shadow: 0 0 0 3px rgba(94, 156, 234, 0.2);
+}
+
+/* ===============================
+   SELECT & DATE INPUTS
+================================= */
+.filter-card select,
+.filter-card input[type="date"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  margin-bottom: 18px;
+  transition: 0.2s ease;
+}
+
+.filter-card select:focus,
+.filter-card input[type="date"]:focus {
+  outline: none;
+  border-color: #5e9cea;
+  box-shadow: 0 0 0 3px rgba(94, 156, 234, 0.2);
+}
+
+/* ===============================
+   DATE ROW
+================================= */
+.date-row {
+  display: flex;
+  gap: 16px;
+}
+
+.date-row div {
+  flex: 1;
+}
+
+/* ===============================
+   BUTTONS
+================================= */
+
+/* Apply Button */
+.apply-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  font-size: 14px;
+  font-weight: 500;
+  background: linear-gradient(135deg, #5e9cea, #4a90e2);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(94, 156, 234, 0.35);
+  transition: 0.2s ease;
+}
+
+.apply-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Reset Button */
+.reset-btn {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #475569;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.reset-btn:hover {
+  background: #f1f5f9;
+}
+
+/* Close Button */
+.close-btn {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.close-btn:hover {
+  background: #e2e8f0;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+@media (max-width: 500px) {
+  .filter-card {
+    width: 100%;
+  }
+
+  .date-row {
+    flex-direction: column;
+  }
+}

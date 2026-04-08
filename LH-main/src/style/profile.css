@@ -1,0 +1,782 @@
+/* ===== Premium Light Profile Page - Advanced Design ===== */
+
+/* CSS Custom Properties for Professional Design */
+:root {
+  --primary-gradient-start: #4f46e5;
+  --primary-gradient-end: #7c3aed;
+  --secondary-gradient-start: #06b6d4;
+  --secondary-gradient-end: #3b82f6;
+  --accent-gradient-start: #10b981;
+  --accent-gradient-end: #059669;
+  --primary-color: #4f46e5;
+  --primary-dark: #4338ca;
+  --primary-light: #6366f1;
+  --secondary-color: #06b6d4;
+  --success-color: #10b981;
+  --warning-color: #f59e0b;
+  --background-gradient-start: #f8fafc;
+  --background-gradient-mid: #f1f5f9;
+  --background-gradient-end: #e2e8f0;
+  --card-background: rgba(255, 255, 255, 0.95);
+  --card-border: rgba(79, 70, 229, 0.1);
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --border-color: rgba(79, 70, 229, 0.08);
+  --shadow-glow: 0 0 40px rgba(79, 70, 229, 0.12);
+  --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.06);
+  --shadow-hover: 0 16px 48px rgba(79, 70, 229, 0.1);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --transition-fast: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Premium Light Background with Animated Gradient */
+.profile-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--background-gradient-start) 0%, var(--background-gradient-mid) 50%, var(--background-gradient-end) 100%);
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(2rem, 5vw, 3rem);
+  box-sizing: border-box;
+  width: 100%;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Animated Background Orbs - Professional Theme */
+.profile-page::before,
+.profile-page::after {
+  content: '';
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.3;
+  animation: float 20s infinite ease-in-out;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.profile-page::before {
+  width: 500px;
+  height: 500px;
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.12), rgba(124, 58, 237, 0.08));
+  top: -250px;
+  right: -250px;
+  animation-delay: 0s;
+}
+
+.profile-page::after {
+  width: 400px;
+  height: 400px;
+  background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(59, 130, 246, 0.08));
+  bottom: -200px;
+  left: -200px;
+  animation-delay: 10s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(40px, -40px) rotate(120deg);
+  }
+  66% {
+    transform: translate(-30px, 30px) rotate(240deg);
+  }
+}
+
+/* Floating Particles */
+.profile-page .particles {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 1400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* Premium Glassmorphism Card - Light Theme */
+.profile-card {
+  background: var(--card-background);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--card-border);
+  box-shadow: 
+    var(--shadow-card),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  overflow: hidden;
+  animation: fadeInUp 1s cubic-bezier(0.4, 0, 0.2, 1);
+  width: 100%;
+  transition: all var(--transition-normal);
+  position: relative;
+}
+
+.profile-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(102, 126, 234, 0.3), 
+    transparent);
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.profile-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 
+    var(--shadow-hover),
+    var(--shadow-glow),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border-color: rgba(102, 126, 234, 0.25);
+}
+
+/* Enhanced Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+/* Premium Header with Gradient - Professional Theme */
+.profile-header {
+  background: linear-gradient(135deg, 
+    rgba(79, 70, 229, 0.04) 0%, 
+    rgba(124, 58, 237, 0.02) 50%,
+    rgba(6, 182, 212, 0.04) 100%);
+  backdrop-filter: blur(10px);
+  padding: clamp(2rem, 5vw, 3rem) clamp(2rem, 6vw, 4rem);
+  border-bottom: 1px solid var(--card-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  width: 100%;
+  position: relative;
+}
+
+.profile-header::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 3rem;
+  right: 3rem;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    transparent, 
+    var(--primary-color), 
+    var(--secondary-color), 
+    transparent);
+  animation: gradient-shift 3s ease-in-out infinite;
+}
+
+@keyframes gradient-shift {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(10px);
+  }
+}
+
+.profile-header-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex: 1;
+}
+
+.profile-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+/* Premium Avatar with Advanced Effects - Light Theme */
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-gradient-start), var(--primary-gradient-end));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+  box-shadow: 
+    0 8px 32px rgba(102, 126, 234, 0.25),
+    inset 0 2px 0 rgba(255, 255, 255, 0.4),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.1);
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.profile-avatar::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.4), 
+    transparent);
+  transform: rotate(45deg);
+  transition: all var(--transition-slow);
+}
+
+.profile-avatar::after {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  z-index: -1;
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+}
+
+.profile-avatar:hover {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 
+    0 12px 40px rgba(102, 126, 234, 0.35),
+    inset 0 2px 0 rgba(255, 255, 255, 0.5);
+}
+
+.profile-avatar:hover::before {
+  top: -100%;
+  left: -100%;
+}
+
+.profile-avatar:hover::after {
+  opacity: 1;
+}
+
+/* Enhanced Profile Details */
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.profile-title {
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin: 0;
+  letter-spacing: -0.05em;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 2px 10px rgba(102, 126, 234, 0.1);
+}
+
+.profile-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  margin: 0;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* Premium Grid Layout */
+.profile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2rem;
+  padding: clamp(2rem, 5vw, 3rem);
+}
+
+/* Advanced Profile Fields - Professional Theme */
+.profile-field {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: linear-gradient(135deg, 
+    rgba(255, 255, 255, 0.95) 0%, 
+    rgba(248, 250, 252, 0.9) 100%);
+  backdrop-filter: blur(10px);
+  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--card-border);
+  transition: all var(--transition-normal);
+  position: relative;
+  overflow: hidden;
+}
+
+.profile-field::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-color), var(--secondary-color), var(--accent-color));
+  transform: scaleX(0);
+  transition: transform var(--transition-normal);
+  transform-origin: left;
+}
+
+.profile-field::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, 
+    rgba(79, 70, 229, 0.03), 
+    transparent);
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+  border-radius: var(--radius-lg);
+}
+
+.profile-field:hover {
+  border-color: rgba(79, 70, 229, 0.2);
+  box-shadow: 
+    0 8px 32px rgba(79, 70, 229, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  transform: translateY(-4px);
+}
+
+.profile-field:hover::before {
+  transform: scaleX(1);
+}
+
+.profile-field:hover::after {
+  opacity: 1;
+}
+
+/* Premium Labels */
+.profile-label {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  position: relative;
+  z-index: 1;
+}
+
+.field-icon {
+  color: var(--primary-color);
+  font-size: 1.125rem;
+  transition: all var(--transition-normal);
+  flex-shrink: 0;
+  filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.15));
+}
+
+.profile-field:hover .field-icon {
+  transform: scale(1.2) rotate(5deg);
+  color: var(--primary-light);
+  filter: drop-shadow(0 4px 8px rgba(79, 70, 229, 0.25));
+}
+
+/* Premium Input Fields - Professional Theme */
+.profile-input {
+  width: 100%;
+  padding: 1rem 1.25rem;
+  border: 2px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  color: var(--text-primary);
+  transition: all var(--transition-normal);
+  box-shadow: 
+    inset 0 2px 4px rgba(0, 0, 0, 0.02),
+    0 2px 8px rgba(0, 0, 0, 0.03);
+  font-family: inherit;
+  position: relative;
+  z-index: 1;
+}
+
+.profile-input::placeholder {
+  color: var(--text-muted);
+  font-style: italic;
+  opacity: 0.7;
+}
+
+.profile-input:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  background: rgba(255, 255, 255, 0.98);
+  box-shadow: 
+    0 0 0 4px rgba(79, 70, 229, 0.1),
+    inset 0 2px 4px rgba(0, 0, 0, 0.02),
+    0 8px 24px rgba(79, 70, 229, 0.15);
+  transform: translateY(-1px);
+}
+
+.profile-input:disabled {
+  background: rgba(248, 250, 252, 0.8);
+  color: var(--text-muted);
+  cursor: not-allowed;
+  border-color: var(--border-color);
+  opacity: 0.7;
+}
+
+.profile-input:disabled::placeholder {
+  color: var(--text-muted);
+  opacity: 0.4;
+}
+
+/* Advanced Edit/Save Button - Light Theme */
+.edit-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: linear-gradient(135deg, var(--primary-gradient-start), var(--primary-gradient-end));
+  color: white;
+  border: none;
+  padding: 1rem 1.5rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  box-shadow: 
+    0 4px 16px rgba(102, 126, 234, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  z-index: 1;
+}
+
+.edit-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, 
+    transparent, 
+    rgba(255, 255, 255, 0.4), 
+    transparent);
+  transition: left var(--transition-slow);
+}
+
+.edit-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  opacity: 0;
+  transition: opacity var(--transition-normal);
+  z-index: -1;
+}
+
+.edit-btn:hover::before {
+  left: 100%;
+}
+
+.edit-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 
+    0 8px 32px rgba(102, 126, 234, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.edit-btn:hover::after {
+  opacity: 1;
+}
+
+.edit-btn:active {
+  transform: translateY(-1px) scale(1.02);
+  box-shadow: 
+    0 4px 16px rgba(102, 126, 234, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.edit-btn.save-mode {
+  background: linear-gradient(135deg, var(--success-color), var(--secondary-color));
+  box-shadow: 
+    0 4px 16px rgba(72, 187, 120, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.edit-btn.save-mode:hover {
+  box-shadow: 
+    0 8px 32px rgba(72, 187, 120, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.edit-btn.cancel-mode {
+  background: linear-gradient(135deg, #6b7280, #4b5563);
+  box-shadow: 
+    0 4px 16px rgba(107, 114, 128, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  margin-right: 0.5rem;
+}
+
+.edit-btn.cancel-mode:hover {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  box-shadow: 
+    0 8px 32px rgba(239, 68, 68, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* Premium Alert Messages - Light Theme */
+.alert {
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-md);
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  animation: slideInDown 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  width: 100%;
+  max-width: 100%;
+  backdrop-filter: blur(20px);
+  border: 1px solid;
+  position: relative;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.alert::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 6px;
+  background: linear-gradient(180deg, var(--success-color), var(--secondary-color));
+}
+
+.alert-success {
+  background: linear-gradient(135deg, 
+    rgba(16, 185, 129, 0.08), 
+    rgba(6, 182, 212, 0.05));
+  color: var(--text-primary);
+  border-color: rgba(16, 185, 129, 0.15);
+  box-shadow: 
+    0 4px 16px rgba(16, 185, 129, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Advanced Responsive Design */
+@media (max-width: 1200px) {
+  .profile-grid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-page {
+    padding: 1rem;
+  }
+  
+  .profile-header {
+    padding: 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  
+  .profile-header::after {
+    left: 1.5rem;
+    right: 1.5rem;
+  }
+  
+  .profile-header-left {
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .profile-header-right {
+    width: 100%;
+    justify-content: center;
+    margin-top: 1rem;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .profile-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+  }
+  
+  .profile-field {
+    padding: 1.25rem;
+  }
+  
+  .edit-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.875rem 1.25rem;
+    font-size: 0.8rem;
+  }
+  
+  .edit-btn.cancel-mode {
+    margin-right: 0;
+    margin-bottom: 0.5rem;
+  }
+  
+  .profile-avatar {
+    width: 64px;
+    height: 64px;
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-page {
+    padding: 0.75rem;
+  }
+  
+  .profile-header {
+    padding: 1rem;
+  }
+  
+  .profile-grid {
+    padding: 1rem;
+    gap: 1rem;
+  }
+  
+  .profile-field {
+    padding: 1rem;
+  }
+  
+  .profile-input {
+    padding: 0.875rem 1rem;
+    font-size: 0.9rem;
+  }
+  
+  .profile-label {
+    font-size: 0.8rem;
+  }
+  
+  .edit-btn {
+    padding: 0.75rem 1rem;
+    font-size: 0.75rem;
+  }
+}
+
+/* Accessibility & Performance */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media (prefers-contrast: high) {
+  .profile-card {
+    border: 2px solid var(--text-primary);
+  }
+  
+  .profile-input {
+    border: 2px solid var(--text-primary);
+  }
+  
+  .edit-btn {
+    border: 2px solid var(--text-primary);
+  }
+}
+
+.edit-btn:focus-visible,
+.profile-input:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+/* Print Styles */
+@media print {
+  .profile-page {
+    background: white;
+    padding: 0;
+  }
+  
+  .profile-card {
+    box-shadow: none;
+    border: 2px solid #000;
+    background: white;
+  }
+  
+  .edit-btn {
+    display: none;
+  }
+  
+  .profile-input:disabled {
+    background: transparent;
+    border: 1px solid #000;
+    color: black;
+  }
+}

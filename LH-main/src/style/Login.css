@@ -1,0 +1,118 @@
+/* ===== SnowCool Login Styles ===== */
+
+.sc-login-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef2f7, #f9fbff);
+}
+
+/* Card */
+.sc-login-card {
+  width: 100%;
+  max-width: 420px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+}
+
+/* Title */
+.sc-login-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+/* Form */
+.sc-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Field group */
+.sc-field-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label */
+.sc-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #374151;
+}
+
+/* Input wrapper */
+.sc-input-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* Input */
+.sc-input {
+  width: 100%;
+  height: 48px;
+  padding: 0 45px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.sc-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  outline: none;
+}
+
+/* Left icon */
+.sc-left-icon {
+  position: absolute;
+  left: 14px;
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+/* Right icon */
+.sc-right-icon {
+  position: absolute;
+  right: 14px;
+  color: #9ca3af;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sc-right-icon:hover {
+  color: #6b7280;
+}
+
+/* Button */
+.sc-login-btn {
+  height: 48px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.sc-login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(59, 130, 246, 0.25);
+}
+
+.sc-login-btn:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}

@@ -1,0 +1,29 @@
+# Query: http://localhost:8087
+# ContextLines: 1
+
+6 results - 4 files
+
+src\api\authApi.js:
+  2  
+  3: const API_URL = "https://ledherhisab.zerlak.com/api/v1/auth/login";
+  4  
+
+src\api\axiosInstance.js:
+  4  const api = axios.create({
+  5:   baseURL: "https://ledherhisab.zerlak.com/api/v1/",
+  6  });
+
+src\components\CreateCustomer.jsx:
+   54          const response = await fetch(
+   55:           "https://ledherhisab.zerlak.com/api/v1/goods/getAllGoods",
+   56            {
+
+  165        const url = isEditMode
+  166:         ? `https://ledherhisab.zerlak.com/api/v1/customers/update/${id}`
+  167:         : "https://ledherhisab.zerlak.com/api/v1/customers/save";
+  168  
+
+src\components\ViewCustomer.jsx:
+  19    const pageSize = 9;
+  20:   const BASE_URL = "https://ledherhisab.zerlak.com/api/v1/customers";
+  21  

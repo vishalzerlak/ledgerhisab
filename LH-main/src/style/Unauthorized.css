@@ -1,0 +1,104 @@
+.unauthorized-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.unauthorized-card {
+  background: white;
+  border-radius: 12px;
+  padding: 60px 40px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.unauthorized-icon {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.unauthorized-card h1 {
+  color: #333;
+  font-size: 32px;
+  margin: 0 0 15px 0;
+  font-weight: 600;
+}
+
+.unauthorized-card p {
+  color: #666;
+  font-size: 16px;
+  margin: 0 0 40px 0;
+  line-height: 1.6;
+}
+
+.unauthorized-actions {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.unauthorized-btn-back,
+.unauthorized-btn-logout {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.unauthorized-btn-back {
+  background-color: #667eea;
+  color: white;
+  flex: 1;
+  min-width: 150px;
+}
+
+.unauthorized-btn-back:hover {
+  background-color: #5568d3;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.unauthorized-btn-logout {
+  background-color: #f0f0f0;
+  color: #333;
+  flex: 1;
+  min-width: 150px;
+}
+
+.unauthorized-btn-logout:hover {
+  background-color: #e0e0e0;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .unauthorized-card {
+    padding: 40px 20px;
+  }
+
+  .unauthorized-icon {
+    font-size: 60px;
+  }
+
+  .unauthorized-card h1 {
+    font-size: 24px;
+  }
+
+  .unauthorized-actions {
+    flex-direction: column;
+  }
+
+  .unauthorized-btn-back,
+  .unauthorized-btn-logout {
+    min-width: auto;
+    width: 100%;
+  }
+}
